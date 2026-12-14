@@ -1,13 +1,34 @@
+@charset "UTF-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&display=swap');
+
 body {
     background-image: none;
     background-color: whitesmoke;
 }
 
 h1#home {
+    background-image: none;
+    color: #e07e3c;
     font-size: 2rem;
+    text-shadow: 1px 1px 1px black;
+
+    /* Faz o background aparecer apenas no texto */
+    -webkit-background-clip: unset;
+    background-clip: unset;
+
+    /* Torna a cor da fonte transparente */
+    -webkit-text-fill-color: unset;
+}
+
+div#header-flex {
+    margin-bottom: 30px;
 }
 
 nav a.cadastro {
+    color: #d3d3d3;
     font-size: 1rem;
     margin: 0px 10px;
 }
@@ -17,9 +38,37 @@ h1.titulos {
 }
 
 main {
-    margin: 80px 5%;
+    margin: 80px 5% 0px 5%;
 }
 
 div.personagens h2 {
     font-size: 1.1rem;
+}
+
+div.personagens p {
+    margin-top: 10px;
+    font-weight: normal;
+    font-size: 1rem;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+aside {
+    margin: 0px 5% 80px 5%;
+    background-color: white;
+}
+
+nav.info-extra ul, div#social ul{
+    font-size: 0.7rem;
+}
+
+p#criador {
+    font-size: 1rem;
+}
+
+div#social {
+    width: 60%;
+}
+
+div#social h3{
+    font-size: 0.9rem;
 }
