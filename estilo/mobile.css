@@ -1,0 +1,25 @@
+body {
+    background-image: none;
+    background-color: whitesmoke;
+}
+
+h1#home {
+    font-size: 2rem;
+}
+
+nav a.cadastro {
+    font-size: 1rem;
+    margin: 0px 10px;
+}
+
+h1.titulos {
+    font-size: 1.4rem;
+}
+
+main {
+    margin: 80px 5%;
+}
+
+div.personagens h2 {
+    font-size: 1.1rem;
+}

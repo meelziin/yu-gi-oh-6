@@ -66,6 +66,11 @@ Hover : cor do link do header
 #fc6603;
 */
 
+::selection {
+    background-color: #e07e3c;
+    color: white;
+}
+
 body {
     background-image: linear-gradient(to bottom, rgb(92, 92, 92), rgba(95, 95, 95, 0.541));
 }
