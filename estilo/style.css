@@ -77,15 +77,9 @@ body::selection {
 
 p {
     text-wrap: pretty; /* melhora a quebra na última linha. */
-    text-indent: 20px;
-    margin: 5px;
-    font-size: 1.1em;
-    font-variant: small-caps; 
-    font-family: "Rubik", sans-serif;
-    text-align: justify;    
+    font-family: "Rubik", sans-serif;   
     hyphens: auto;          /* Adiciona hífens automaticamente para quebrar palavras longas */
     -webkit-hyphens: auto;  /* Garante que funcione no Chrome/Safari */
-    line-height: 1.8;
 }
 
 h1 {
@@ -105,8 +99,10 @@ a {
 }
 
 img {
+    display: block;
     height: 320px;
     width: 200px;
+    margin: auto;
 }
 
 hr {
@@ -199,10 +195,19 @@ main {
 
 .personagens {
     margin: 10px;
-    padding: 10px;
-    width: 200px;
+    padding: 20px;
+    width: 240px;
     border-radius: 0px 0px 10px 10px;
     box-shadow: 4px 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+div.personagens p {
+    text-align: start;  
+    font-size: 1.1em;
+    text-indent: 20px;
+    margin: 5px 0px;
+    padding: 0px 5px;
+    line-height: 1.5;
 }
 
 .cartas:hover , .personagens:hover {
