@@ -9,7 +9,16 @@
 </head>
 <body>
     <header>
-        <h1 id="home">Fandom Yu-Gi-Oh!</h1>
+        <div id="header-flex">
+            <div id="logo">
+                <img src="imagens/logo/Back-ZX-Site.webp" alt="Carta Yu-Gi-Oh virada para baixo">
+            </div>
+            
+            <div>
+                <h1 id="home">Fandom Yu-Gi-Oh!</h1>
+            </div>
+        </div>
+
         <nav>
             <a href="#">Cadastrar-se</a>
             <a href="#">Fazer login</a>
@@ -21,17 +30,29 @@
             <h1 class="titulos">Cartas Yu-Gi-Oh</h1>
 
             <div class="container-flex">
-                <div class="cartas"><img src="imagens/cartas/monstro.webp" alt=""><p><a href="monstros.html" target="_self">MONSTROS</a></p></div>
+                <a href="monstros.html" target="_self">
+                    <div class="cartas"><img src="imagens/cartas/monstro.webp" alt="Monstro"><p>MONSTRO</p></div>
+                </a>
 
-                <div class="cartas"><img src="imagens/cartas/armadilha.webp" alt=""><p><a href="armadilhas.html" target="_self">ARMADILHAS</a></p></div>
+                <a href="armadilhas.html" target="_self"> 
+                    <div class="cartas"><img src="imagens/cartas/armadilha.webp" alt=""><p>ARMADILHAS</p></div>
+                </a>
 
-                <div class="cartas"><img src="imagens/cartas/magia.webp" alt=""><p><a href="magias.html" target="_self">MAGIAS</a></p></div>
+                <a href="magias.html" target="_self">
+                    <div class="cartas"><img src="imagens/cartas/magia.webp" alt=""><p>MAGIAS</p></div>
+                </a>
 
-                <div class="cartas"><img src="imagens/cartas/links.webp" alt=""><p><a href="links.html" target="_self">LINKS</a></p></div>
+                <a href="links.html" target="_self">
+                    <div class="cartas"><img src="imagens/cartas/links.webp" alt=""><p>LINKS</p></div>
+                </a>
 
-                <div class="cartas"><img src="imagens/cartas/xyz.webp" alt=""><p><a href="">XYZ</a></p></div>
+                <a href="#">
+                    <div class="cartas"><img src="imagens/cartas/xyz.webp" alt=""><p>XYZ</p></div>
+                </a>
 
-                <div class="cartas"><img src="imagens/cartas/tdas-cartas.webp" alt=""><p><a href="">TODAS CARTAS</a></p></div>
+                <a href="#">
+                    <div class="cartas"><img src="imagens/cartas/tdas-cartas.webp" alt=""><p>TODAS AS CARTAS</p></div>
+                </a>
             </div>
         </section>
 
@@ -61,21 +82,23 @@
     </main>
 
     <aside>
-        <h3 id="extra">Informações sobre Yu-Gi-Oh</h3>
-        <nav>
-            <ul>
-                <li><a href="#">Animes</a></li>
-                <li><a href="#">Pacotes</a></li>
-                <li><a href="#">Mangás</a></li>
-                <li><a href="#">Curiosidades</a></li>
-                <li><a href="#">Jogos</a></li>
-                <li><a href="#">Dicas de Decks</a></li>
-                <li><a href="#">Personagens</a></li>
-                <li><a href="#">Como Jogar</a></li>
-                <li><a href="#">Criador da Obra</a></li>
-                <li><a href="#">Comunidade</a></li>
-            </ul>
-        </nav>
+        <h3 id="titulo-extra">Informações sobre Yu-Gi-Oh</h3>
+        <div id="conteiner-flex-extra">
+            <nav class="info-extra">
+                <ul>
+                    <li><a href="#">Animes</a></li>
+                    <li><a href="#">Pacotes</a></li>
+                    <li><a href="#">Mangás</a></li>
+                    <li><a href="#">Curiosidades</a></li>
+                    <li><a href="#">Jogos</a></li>
+                    <li><a href="#">Dicas de Decks</a></li>
+                    <li><a href="#">Personagens</a></li>
+                    <li><a href="#">Como Jogar</a></li>
+                    <li><a href="#">Criador da Obra</a></li>
+                    <li><a href="#">Comunidade</a></li>
+                </ul>
+            </nav>
+        </div>
     </aside>
 
     <footer>

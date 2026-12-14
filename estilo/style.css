@@ -118,7 +118,22 @@ header {
     border-radius: 0px 0px 5px 5px; 
 }
 
-#home {
+div.header-flex {
+    width: 100%;
+    display: flex;
+}
+
+div#logo {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+div#logo img {
+    width: 100px;
+    height: 150px;
+}
+
+h1#home {
     font-size: 3em;
     font-weight: bold;
     font-family: 'Times New Roman', Times, serif;
@@ -191,6 +206,7 @@ main {
 .cartas p {
     text-align: center;
     text-indent: 0px;
+    margin-top: 10px;
 }
 
 .personagens {
@@ -220,7 +236,7 @@ aside {
     
 }
 
-#extra {
+h3#titulo-extra {
     font-family: "Cinzel";
     color: white;
     background-color: #A34111;
@@ -228,11 +244,17 @@ aside {
     padding: 10px 0;
 }
 
-aside nav {
-    margin: 0px 50px;
+div#conteiner-flex-extra {
+    width: 100%;
+    display: flex;
+    justify-content: center;
 }
 
-nav ul { 
+nav.info-extra {
+    width: 100%;
+}
+
+nav.info-extra ul { 
     font-size: 1.2em;
     display: grid;
     grid-template-columns: repeat(2, 1fr); /* Mantém as 3 colunas */
@@ -240,22 +262,22 @@ nav ul {
     list-style-type: none;
     padding: 10px;
     margin: 10px auto;
-    align-items: center;
+    justify-items: center;
     word-wrap: normal;
     font-family: monospace;
     font-weight: normal;
     text-align: left;
-    columns: 2;
+    columns: 3;
     list-style-type: none;
 }
 
-nav li:hover {
+nav.info-extra li:hover {
     color: #A34111;
     font-weight: bold;
     transform: scale(1.03);
 }
 
-nav ul > li {
+nav.info-extra ul > li {
     padding: 15px 0px 15px 1px;
     
 }
